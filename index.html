@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a81fdebc2529238a5c8dbd282995beff {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a81fdebc2529238a5c8dbd282995beff" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a81fdebc2529238a5c8dbd282995beff = L.map(
+                "map_a81fdebc2529238a5c8dbd282995beff",
+                {
+                    center: [55.70495765926868, 37.45540769825021],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 11,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a2f226492246c4304378cd3c5cfcd945 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var marker_80cc95b1eedd6b9c3d43b85b39f0c77e = L.marker(
+                [55.73908768272435, 37.41442148453358],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_3de01db299a53b42aac1cc8f8f9509c4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_80cc95b1eedd6b9c3d43b85b39f0c77e.setIcon(icon_3de01db299a53b42aac1cc8f8f9509c4);
+        
+    
+        var popup_8af3d43c7c23782f851bbae4f95dc9de = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5de4baa11aca85794f66859c53a29d62 = $(`<div id="html_5de4baa11aca85794f66859c53a29d62" style="width: 100.0%; height: 100.0%;">&#39;@grechyaa</div>`)[0];
+            popup_8af3d43c7c23782f851bbae4f95dc9de.setContent(html_5de4baa11aca85794f66859c53a29d62);
+        
+
+        marker_80cc95b1eedd6b9c3d43b85b39f0c77e.bindPopup(popup_8af3d43c7c23782f851bbae4f95dc9de)
+        ;
+
+        
+    
+    
+            var marker_d397f8c737a57dbf1b50653dc2ddc8e0 = L.marker(
+                [55.78254477166315, 37.53171373043862],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_f4a415cf3229e67b467cb182aa100410 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_d397f8c737a57dbf1b50653dc2ddc8e0.setIcon(icon_f4a415cf3229e67b467cb182aa100410);
+        
+    
+        var popup_f746629ee94dc0adc1ae01178d7c91f6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e001b8dc835bfbe1cc8aaee5c23be260 = $(`<div id="html_e001b8dc835bfbe1cc8aaee5c23be260" style="width: 100.0%; height: 100.0%;">Alexandra_A</div>`)[0];
+            popup_f746629ee94dc0adc1ae01178d7c91f6.setContent(html_e001b8dc835bfbe1cc8aaee5c23be260);
+        
+
+        marker_d397f8c737a57dbf1b50653dc2ddc8e0.bindPopup(popup_f746629ee94dc0adc1ae01178d7c91f6)
+        ;
+
+        
+    
+    
+            var marker_b96782c484b10be3b07158f415a9fa16 = L.marker(
+                [55.713880320175086, 37.77044391155811],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_6ad735463efa780e4d3dc59b1a56d31f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b96782c484b10be3b07158f415a9fa16.setIcon(icon_6ad735463efa780e4d3dc59b1a56d31f);
+        
+    
+        var popup_4e721b1399ed41955f38ab93efa162c2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1c4888cdf04a2f7d94b73fdc7b11298c = $(`<div id="html_1c4888cdf04a2f7d94b73fdc7b11298c" style="width: 100.0%; height: 100.0%;">&#39;@dasha_v</div>`)[0];
+            popup_4e721b1399ed41955f38ab93efa162c2.setContent(html_1c4888cdf04a2f7d94b73fdc7b11298c);
+        
+
+        marker_b96782c484b10be3b07158f415a9fa16.bindPopup(popup_4e721b1399ed41955f38ab93efa162c2)
+        ;
+
+        
+    
+    
+            var marker_fb2747bd67c60beffe6827686d8e418f = L.marker(
+                [55.77730897840173, 37.52505648766002],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_9157574343050002ad946d401de46b8b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_fb2747bd67c60beffe6827686d8e418f.setIcon(icon_9157574343050002ad946d401de46b8b);
+        
+    
+        var popup_85765b267cbb92927a094a2525eaa30a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_941195b489ae89182a421c61d51bcf28 = $(`<div id="html_941195b489ae89182a421c61d51bcf28" style="width: 100.0%; height: 100.0%;">&#39;@Eugeniya_swa</div>`)[0];
+            popup_85765b267cbb92927a094a2525eaa30a.setContent(html_941195b489ae89182a421c61d51bcf28);
+        
+
+        marker_fb2747bd67c60beffe6827686d8e418f.bindPopup(popup_85765b267cbb92927a094a2525eaa30a)
+        ;
+
+        
+    
+    
+            var marker_ce4734a0d34d1a5be827a3a12dc7d8e4 = L.marker(
+                [55.78751043749208, 37.55930259711489],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_9dd8286f7cd5f02dc8806b26d732c529 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_ce4734a0d34d1a5be827a3a12dc7d8e4.setIcon(icon_9dd8286f7cd5f02dc8806b26d732c529);
+        
+    
+        var popup_a3b57d94593cd45e07c7efe124a91df5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e990c01e01a3129e188bb579e0e8fde2 = $(`<div id="html_e990c01e01a3129e188bb579e0e8fde2" style="width: 100.0%; height: 100.0%;">Анастасия</div>`)[0];
+            popup_a3b57d94593cd45e07c7efe124a91df5.setContent(html_e990c01e01a3129e188bb579e0e8fde2);
+        
+
+        marker_ce4734a0d34d1a5be827a3a12dc7d8e4.bindPopup(popup_a3b57d94593cd45e07c7efe124a91df5)
+        ;
+
+        
+    
+    
+            var marker_0e269a2f579f28d3b85e354eb730e7dd = L.marker(
+                [55.78751043749208, 37.55930259711489],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_01c1cb87db13cebb8abb16c884efdb9b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_0e269a2f579f28d3b85e354eb730e7dd.setIcon(icon_01c1cb87db13cebb8abb16c884efdb9b);
+        
+    
+        var popup_59192bf037b4da792ae6d47dcfd0eaf6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_766c7837ef1be768f7dbd525547dee22 = $(`<div id="html_766c7837ef1be768f7dbd525547dee22" style="width: 100.0%; height: 100.0%;">&#39;@hinastiiaa</div>`)[0];
+            popup_59192bf037b4da792ae6d47dcfd0eaf6.setContent(html_766c7837ef1be768f7dbd525547dee22);
+        
+
+        marker_0e269a2f579f28d3b85e354eb730e7dd.bindPopup(popup_59192bf037b4da792ae6d47dcfd0eaf6)
+        ;
+
+        
+    
+    
+            var marker_751cad2dd30d84771065a5a3b4142b13 = L.marker(
+                [55.81966198250662, 37.37464667237385],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_55391432493271b83bfc7b955e349bf3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_751cad2dd30d84771065a5a3b4142b13.setIcon(icon_55391432493271b83bfc7b955e349bf3);
+        
+    
+        var popup_7ae0485507d803186f98f6632f29b0f9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_74dd82a424e2f15be3b73dcc325090bf = $(`<div id="html_74dd82a424e2f15be3b73dcc325090bf" style="width: 100.0%; height: 100.0%;">Елена Богинская</div>`)[0];
+            popup_7ae0485507d803186f98f6632f29b0f9.setContent(html_74dd82a424e2f15be3b73dcc325090bf);
+        
+
+        marker_751cad2dd30d84771065a5a3b4142b13.bindPopup(popup_7ae0485507d803186f98f6632f29b0f9)
+        ;
+
+        
+    
+    
+            var marker_2dec94992c66588f30d19c8f8fe0c71e = L.marker(
+                [55.7146764698844, 37.43440377400975],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_6945508db5753a4417e9d7b995883115 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2dec94992c66588f30d19c8f8fe0c71e.setIcon(icon_6945508db5753a4417e9d7b995883115);
+        
+    
+        var popup_a8a0124abf0f45ab45e0708fc8367f69 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_78ee99fb3d3c4cc4e28f696677b4b2fb = $(`<div id="html_78ee99fb3d3c4cc4e28f696677b4b2fb" style="width: 100.0%; height: 100.0%;">:)))</div>`)[0];
+            popup_a8a0124abf0f45ab45e0708fc8367f69.setContent(html_78ee99fb3d3c4cc4e28f696677b4b2fb);
+        
+
+        marker_2dec94992c66588f30d19c8f8fe0c71e.bindPopup(popup_a8a0124abf0f45ab45e0708fc8367f69)
+        ;
+
+        
+    
+    
+            var marker_da0bee3f58c8fd4f0da9c94107c81eeb = L.marker(
+                [55.804209762660136, 37.54483593513503],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_fd1d41b5802ca976e1fa037b90a3f835 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_da0bee3f58c8fd4f0da9c94107c81eeb.setIcon(icon_fd1d41b5802ca976e1fa037b90a3f835);
+        
+    
+        var popup_3c98f9c1152926ee8307ef336c63f9a1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5825a8b13300add3f429c5b8123ffad7 = $(`<div id="html_5825a8b13300add3f429c5b8123ffad7" style="width: 100.0%; height: 100.0%;">&#39;@Irina_Ponomareva_V</div>`)[0];
+            popup_3c98f9c1152926ee8307ef336c63f9a1.setContent(html_5825a8b13300add3f429c5b8123ffad7);
+        
+
+        marker_da0bee3f58c8fd4f0da9c94107c81eeb.bindPopup(popup_3c98f9c1152926ee8307ef336c63f9a1)
+        ;
+
+        
+    
+    
+            var marker_64a0a26ef29e31c698687889a49604b4 = L.marker(
+                [55.81388676325077, 37.47258925578601],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_6a6f2fc856d21d74a69115d038c981f0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_64a0a26ef29e31c698687889a49604b4.setIcon(icon_6a6f2fc856d21d74a69115d038c981f0);
+        
+    
+        var popup_ce577930569ec9ef7725d789556da232 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b237ad6ce2cb802bfdda39149e6ea135 = $(`<div id="html_b237ad6ce2cb802bfdda39149e6ea135" style="width: 100.0%; height: 100.0%;">Маргарита Майэр</div>`)[0];
+            popup_ce577930569ec9ef7725d789556da232.setContent(html_b237ad6ce2cb802bfdda39149e6ea135);
+        
+
+        marker_64a0a26ef29e31c698687889a49604b4.bindPopup(popup_ce577930569ec9ef7725d789556da232)
+        ;
+
+        
+    
+    
+            var marker_f86dadf68562ae5c848150dfc07a80a4 = L.marker(
+                [55.74844643950956, 37.407644532220615],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_eb1418ec532b4e4d9be77615e55da5e4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f86dadf68562ae5c848150dfc07a80a4.setIcon(icon_eb1418ec532b4e4d9be77615e55da5e4);
+        
+    
+        var popup_b94f8f5c89402ab1e3982702774982d2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b4fa2ed5034afc03c22a2a28f08d555e = $(`<div id="html_b4fa2ed5034afc03c22a2a28f08d555e" style="width: 100.0%; height: 100.0%;">:)</div>`)[0];
+            popup_b94f8f5c89402ab1e3982702774982d2.setContent(html_b4fa2ed5034afc03c22a2a28f08d555e);
+        
+
+        marker_f86dadf68562ae5c848150dfc07a80a4.bindPopup(popup_b94f8f5c89402ab1e3982702774982d2)
+        ;
+
+        
+    
+    
+            var marker_06e46318535811da04c48d61f6e0544b = L.marker(
+                [55.78486649205155, 37.52266498477218],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_059e4f40e470a9ac6d900ebffe94ce4a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_06e46318535811da04c48d61f6e0544b.setIcon(icon_059e4f40e470a9ac6d900ebffe94ce4a);
+        
+    
+        var popup_cbc693741520629a6d7b97c3ccea5861 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_add7c0ca6b4b3b79979a68f205e2dcb3 = $(`<div id="html_add7c0ca6b4b3b79979a68f205e2dcb3" style="width: 100.0%; height: 100.0%;">Victoria</div>`)[0];
+            popup_cbc693741520629a6d7b97c3ccea5861.setContent(html_add7c0ca6b4b3b79979a68f205e2dcb3);
+        
+
+        marker_06e46318535811da04c48d61f6e0544b.bindPopup(popup_cbc693741520629a6d7b97c3ccea5861)
+        ;
+
+        
+    
+    
+            var marker_0d80a61914bc4c9cde4340cb558dbc9d = L.marker(
+                [55.79459723562656, 37.518197282924106],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_ed31242abd9859173f78499ce911c857 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_0d80a61914bc4c9cde4340cb558dbc9d.setIcon(icon_ed31242abd9859173f78499ce911c857);
+        
+    
+        var popup_1f91f15fc61de4aed829f8d21f69c161 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b8616ed7add8c3d1daf52d1ae42c8fbf = $(`<div id="html_b8616ed7add8c3d1daf52d1ae42c8fbf" style="width: 100.0%; height: 100.0%;">Olga</div>`)[0];
+            popup_1f91f15fc61de4aed829f8d21f69c161.setContent(html_b8616ed7add8c3d1daf52d1ae42c8fbf);
+        
+
+        marker_0d80a61914bc4c9cde4340cb558dbc9d.bindPopup(popup_1f91f15fc61de4aed829f8d21f69c161)
+        ;
+
+        
+    
+    
+            var marker_3e18ebec069159eb71ec6d1dde166755 = L.marker(
+                [55.1950571945217, 36.59419086446017],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_b02ccd69167d0aaf199f5fdff7038a70 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_3e18ebec069159eb71ec6d1dde166755.setIcon(icon_b02ccd69167d0aaf199f5fdff7038a70);
+        
+    
+        var popup_88682c348cae83375c33ce1f62c9fac5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ee5f6ea838a12fd41ceb0a6b7fa598ea = $(`<div id="html_ee5f6ea838a12fd41ceb0a6b7fa598ea" style="width: 100.0%; height: 100.0%;">Калужская область, Боровский район, г. Ермолино</div>`)[0];
+            popup_88682c348cae83375c33ce1f62c9fac5.setContent(html_ee5f6ea838a12fd41ceb0a6b7fa598ea);
+        
+
+        marker_3e18ebec069159eb71ec6d1dde166755.bindPopup(popup_88682c348cae83375c33ce1f62c9fac5)
+        ;
+
+        
+    
+    
+            var marker_37fff14b7e81aff96ce70df844095b3d = L.marker(
+                [55.58688067375963, 37.10020868912007],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_fde4ba2cd7c1a7e2fef5aa866209ced5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_37fff14b7e81aff96ce70df844095b3d.setIcon(icon_fde4ba2cd7c1a7e2fef5aa866209ced5);
+        
+    
+        var popup_2a2e87e9a398d9984d07583d3eb90176 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ff35d56826aa47f9ea371a6662848ace = $(`<div id="html_ff35d56826aa47f9ea371a6662848ace" style="width: 100.0%; height: 100.0%;">Inna Manasyan</div>`)[0];
+            popup_2a2e87e9a398d9984d07583d3eb90176.setContent(html_ff35d56826aa47f9ea371a6662848ace);
+        
+
+        marker_37fff14b7e81aff96ce70df844095b3d.bindPopup(popup_2a2e87e9a398d9984d07583d3eb90176)
+        ;
+
+        
+    
+    
+            var marker_64f88c4ba66bef3b6008ff2ef1f1d0e6 = L.marker(
+                [54.14617447270837, 37.58316830619344],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_0815808ee7ee0be2cae68ae5407e5284 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_64f88c4ba66bef3b6008ff2ef1f1d0e6.setIcon(icon_0815808ee7ee0be2cae68ae5407e5284);
+        
+    
+        var popup_493d9052d219a8b15adf888e5ed7df2f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_78f4d1dbd0cfad5cfc6b5daf6e7d342e = $(`<div id="html_78f4d1dbd0cfad5cfc6b5daf6e7d342e" style="width: 100.0%; height: 100.0%;">Алёна Мирошина</div>`)[0];
+            popup_493d9052d219a8b15adf888e5ed7df2f.setContent(html_78f4d1dbd0cfad5cfc6b5daf6e7d342e);
+        
+
+        marker_64f88c4ba66bef3b6008ff2ef1f1d0e6.bindPopup(popup_493d9052d219a8b15adf888e5ed7df2f)
+        ;
+
+        
+    
+    
+            var marker_61ef5c3caebc2073edf94592c36c5791 = L.marker(
+                [55.79326685654175, 37.44876624955925],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_01542daa78466c1c6f65acf5d87e9bfd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_61ef5c3caebc2073edf94592c36c5791.setIcon(icon_01542daa78466c1c6f65acf5d87e9bfd);
+        
+    
+        var popup_cf6795954eb85858596090aa5c4edbce = L.popup({"maxWidth": "100%"});
+
+        
+            var html_98ac29e621851aedbd206feb648e64f8 = $(`<div id="html_98ac29e621851aedbd206feb648e64f8" style="width: 100.0%; height: 100.0%;">Lisa Tomilina</div>`)[0];
+            popup_cf6795954eb85858596090aa5c4edbce.setContent(html_98ac29e621851aedbd206feb648e64f8);
+        
+
+        marker_61ef5c3caebc2073edf94592c36c5791.bindPopup(popup_cf6795954eb85858596090aa5c4edbce)
+        ;
+
+        
+    
+    
+            var marker_f2e9e5f61e1107652e1771196a93513d = L.marker(
+                [55.68966808646166, 37.25667549169357],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_7c857e0c16c429c29536bd01e150bcf7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f2e9e5f61e1107652e1771196a93513d.setIcon(icon_7c857e0c16c429c29536bd01e150bcf7);
+        
+    
+        var popup_bf16e810c9661757ab076137bc8c673c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4e944fea6d25876f9e1c4193cc3d603b = $(`<div id="html_4e944fea6d25876f9e1c4193cc3d603b" style="width: 100.0%; height: 100.0%;">Виталия</div>`)[0];
+            popup_bf16e810c9661757ab076137bc8c673c.setContent(html_4e944fea6d25876f9e1c4193cc3d603b);
+        
+
+        marker_f2e9e5f61e1107652e1771196a93513d.bindPopup(popup_bf16e810c9661757ab076137bc8c673c)
+        ;
+
+        
+    
+    
+            var marker_03c1bdc3e5973c1a7c01a23bdfb21c41 = L.marker(
+                [55.79300815339721, 37.50729499053615],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_373e2a0a6775a4a952349da1856c85cb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_03c1bdc3e5973c1a7c01a23bdfb21c41.setIcon(icon_373e2a0a6775a4a952349da1856c85cb);
+        
+    
+        var popup_fa1e8f27304436cabe2370dae779b2fe = L.popup({"maxWidth": "100%"});
+
+        
+            var html_27aedb46647702b67f6e1ef822fcd06c = $(`<div id="html_27aedb46647702b67f6e1ef822fcd06c" style="width: 100.0%; height: 100.0%;">Новопесчаная 25к2</div>`)[0];
+            popup_fa1e8f27304436cabe2370dae779b2fe.setContent(html_27aedb46647702b67f6e1ef822fcd06c);
+        
+
+        marker_03c1bdc3e5973c1a7c01a23bdfb21c41.bindPopup(popup_fa1e8f27304436cabe2370dae779b2fe)
+        ;
+
+        
+    
+    
+            var marker_3ca8ce5cb51ea38a2ff215f88264fd66 = L.marker(
+                [56.05461599829487, 37.59539619595094],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_787be60e8ab92900f1c64624817010d7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_3ca8ce5cb51ea38a2ff215f88264fd66.setIcon(icon_787be60e8ab92900f1c64624817010d7);
+        
+    
+        var popup_e60ed59d4b316b94f782a88727767a38 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f38f10ec334d76398016a7d0ead0bc27 = $(`<div id="html_f38f10ec334d76398016a7d0ead0bc27" style="width: 100.0%; height: 100.0%;">Елена К и Ева</div>`)[0];
+            popup_e60ed59d4b316b94f782a88727767a38.setContent(html_f38f10ec334d76398016a7d0ead0bc27);
+        
+
+        marker_3ca8ce5cb51ea38a2ff215f88264fd66.bindPopup(popup_e60ed59d4b316b94f782a88727767a38)
+        ;
+
+        
+    
+    
+            var marker_2c3089aefa6c7145262d67cda6a937a3 = L.marker(
+                [55.78229262987437, 37.08237610793644],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_75fd5af1c60317542953c8dab278a738 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2c3089aefa6c7145262d67cda6a937a3.setIcon(icon_75fd5af1c60317542953c8dab278a738);
+        
+    
+        var popup_c9dfffb41b48453bdc95c679631df1a5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0e0c46d6a22ca531d3640193fdecb88e = $(`<div id="html_0e0c46d6a22ca531d3640193fdecb88e" style="width: 100.0%; height: 100.0%;">Zhenyashdk</div>`)[0];
+            popup_c9dfffb41b48453bdc95c679631df1a5.setContent(html_0e0c46d6a22ca531d3640193fdecb88e);
+        
+
+        marker_2c3089aefa6c7145262d67cda6a937a3.bindPopup(popup_c9dfffb41b48453bdc95c679631df1a5)
+        ;
+
+        
+    
+    
+            var marker_f5a02bc679ab7496424ec35bc56ec5bc = L.marker(
+                [55.76996247892736, 37.49392090248525],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_8bd34ccbbfb161301f218f9e8bf7110d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f5a02bc679ab7496424ec35bc56ec5bc.setIcon(icon_8bd34ccbbfb161301f218f9e8bf7110d);
+        
+    
+        var popup_9805fb77febf827523196cedd771ea3f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5e8c730fb9e2193d1929a6984af613ac = $(`<div id="html_5e8c730fb9e2193d1929a6984af613ac" style="width: 100.0%; height: 100.0%;">Paullina1509</div>`)[0];
+            popup_9805fb77febf827523196cedd771ea3f.setContent(html_5e8c730fb9e2193d1929a6984af613ac);
+        
+
+        marker_f5a02bc679ab7496424ec35bc56ec5bc.bindPopup(popup_9805fb77febf827523196cedd771ea3f)
+        ;
+
+        
+    
+    
+            var marker_6dc6a0546fe6046e2b178a6754bedef2 = L.marker(
+                [55.7535278108991, 37.506944326455056],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_21ffed376cd7a3aa047463f2a6ed190d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_6dc6a0546fe6046e2b178a6754bedef2.setIcon(icon_21ffed376cd7a3aa047463f2a6ed190d);
+        
+    
+        var popup_014abab54854048608458dc2fef94bc2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_46d95dde748ea46c2baaa1d2125fe4fd = $(`<div id="html_46d95dde748ea46c2baaa1d2125fe4fd" style="width: 100.0%; height: 100.0%;">Polina</div>`)[0];
+            popup_014abab54854048608458dc2fef94bc2.setContent(html_46d95dde748ea46c2baaa1d2125fe4fd);
+        
+
+        marker_6dc6a0546fe6046e2b178a6754bedef2.bindPopup(popup_014abab54854048608458dc2fef94bc2)
+        ;
+
+        
+    
+    
+            var marker_4f4e7c1e2ddd8e3e757f83f74d829dff = L.marker(
+                [55.68848916271186, 37.46740089905124],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_d4a5d6c2911ffc789d327e84146ba182 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_4f4e7c1e2ddd8e3e757f83f74d829dff.setIcon(icon_d4a5d6c2911ffc789d327e84146ba182);
+        
+    
+        var popup_b97ac8f5b9f08cf9de5e88d069df3aef = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b48b4cbfe4bb25cd1e316785fa26d1be = $(`<div id="html_b48b4cbfe4bb25cd1e316785fa26d1be" style="width: 100.0%; height: 100.0%;">Оля</div>`)[0];
+            popup_b97ac8f5b9f08cf9de5e88d069df3aef.setContent(html_b48b4cbfe4bb25cd1e316785fa26d1be);
+        
+
+        marker_4f4e7c1e2ddd8e3e757f83f74d829dff.bindPopup(popup_b97ac8f5b9f08cf9de5e88d069df3aef)
+        ;
+
+        
+    
+    
+            var marker_c5a37035de4fc00eed97877b141e2fbe = L.marker(
+                [55.78006628520797, 37.46996529415004],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_19ef14d9edf2ee62dee00b8b4c789fac = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_c5a37035de4fc00eed97877b141e2fbe.setIcon(icon_19ef14d9edf2ee62dee00b8b4c789fac);
+        
+    
+        var popup_39cb10c8f66c9a708d27d00d5fc51543 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7f3ed08147fac91b56d6daf542f79711 = $(`<div id="html_7f3ed08147fac91b56d6daf542f79711" style="width: 100.0%; height: 100.0%;">Yulia Osipova</div>`)[0];
+            popup_39cb10c8f66c9a708d27d00d5fc51543.setContent(html_7f3ed08147fac91b56d6daf542f79711);
+        
+
+        marker_c5a37035de4fc00eed97877b141e2fbe.bindPopup(popup_39cb10c8f66c9a708d27d00d5fc51543)
+        ;
+
+        
+    
+    
+            var marker_e3e3a791532cebe7b12d0ecba9e0edd0 = L.marker(
+                [55.74537804325273, 37.63197906205032],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_f58e32b010808637ee57fa81c79f45b2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_e3e3a791532cebe7b12d0ecba9e0edd0.setIcon(icon_f58e32b010808637ee57fa81c79f45b2);
+        
+    
+        var popup_7cafdaf6df328aa6c1f73b2cec8830aa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_605c664ebf373a987cd4bad2b95469f7 = $(`<div id="html_605c664ebf373a987cd4bad2b95469f7" style="width: 100.0%; height: 100.0%;">Ксюша и Марс Игоревич</div>`)[0];
+            popup_7cafdaf6df328aa6c1f73b2cec8830aa.setContent(html_605c664ebf373a987cd4bad2b95469f7);
+        
+
+        marker_e3e3a791532cebe7b12d0ecba9e0edd0.bindPopup(popup_7cafdaf6df328aa6c1f73b2cec8830aa)
+        ;
+
+        
+    
+    
+            var marker_021393853737de1c8fee2195377230d0 = L.marker(
+                [56.06602103860531, 37.80567888257974],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_a4c0e6e6116fd94b665e5ce6d09b3170 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_021393853737de1c8fee2195377230d0.setIcon(icon_a4c0e6e6116fd94b665e5ce6d09b3170);
+        
+    
+        var popup_32ca855985b6d5804921e62cccaf679b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_221f5f59ca607d456d7bed1785b23e55 = $(`<div id="html_221f5f59ca607d456d7bed1785b23e55" style="width: 100.0%; height: 100.0%;">Дарья Марку и Марк</div>`)[0];
+            popup_32ca855985b6d5804921e62cccaf679b.setContent(html_221f5f59ca607d456d7bed1785b23e55);
+        
+
+        marker_021393853737de1c8fee2195377230d0.bindPopup(popup_32ca855985b6d5804921e62cccaf679b)
+        ;
+
+        
+    
+    
+            var marker_60d98c09d893b0f67327c16ddd2d3ba3 = L.marker(
+                [55.75824316505686, 37.5412282800984],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_412f855f385bc06b3df91072557688e2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_60d98c09d893b0f67327c16ddd2d3ba3.setIcon(icon_412f855f385bc06b3df91072557688e2);
+        
+    
+        var popup_42097ae87344e814c4cae7d13c4d27a3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_49d870b081b6109ed98b9539bebdfecb = $(`<div id="html_49d870b081b6109ed98b9539bebdfecb" style="width: 100.0%; height: 100.0%;">Мария Зарубина</div>`)[0];
+            popup_42097ae87344e814c4cae7d13c4d27a3.setContent(html_49d870b081b6109ed98b9539bebdfecb);
+        
+
+        marker_60d98c09d893b0f67327c16ddd2d3ba3.bindPopup(popup_42097ae87344e814c4cae7d13c4d27a3)
+        ;
+
+        
+    
+    
+            var marker_15edaf231ee30e14f851679d5696ccc1 = L.marker(
+                [55.77293229513278, 37.48640546129448],
+                {}
+            ).addTo(map_a81fdebc2529238a5c8dbd282995beff);
+        
+    
+            var icon_dea5b77410262307356cdd6bc21de552 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "comment", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_15edaf231ee30e14f851679d5696ccc1.setIcon(icon_dea5b77410262307356cdd6bc21de552);
+        
+    
+        var popup_023ca7ac6c915e0d29f13a637b7e2d2a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_139b3be68740e4ecdf848279ec6741b4 = $(`<div id="html_139b3be68740e4ecdf848279ec6741b4" style="width: 100.0%; height: 100.0%;">Арина и Ян (19.05)</div>`)[0];
+            popup_023ca7ac6c915e0d29f13a637b7e2d2a.setContent(html_139b3be68740e4ecdf848279ec6741b4);
+        
+
+        marker_15edaf231ee30e14f851679d5696ccc1.bindPopup(popup_023ca7ac6c915e0d29f13a637b7e2d2a)
+        ;
+
+        
+    
+</script>
+</html>
